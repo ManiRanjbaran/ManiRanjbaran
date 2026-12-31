@@ -1,5 +1,5 @@
 # 💫 About Me:
-Learning REACT at the moment 🌐
+idk really
 
 
 ## 🌐 Socials:
