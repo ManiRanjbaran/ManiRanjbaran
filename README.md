@@ -1,5 +1,5 @@
 # 💫 About Me:
-My name is mani 🐉<br>Learning REACT at the moment 🌐
+Learning REACT at the moment 🌐
 
 
 ## 🌐 Socials:
